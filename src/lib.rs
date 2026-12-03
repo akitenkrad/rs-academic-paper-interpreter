@@ -44,6 +44,7 @@ pub mod pdf;
 pub mod shared;
 
 // Re-export main types at crate root
+pub use client::UnpaywallClient;
 pub use client::{PaperClient, PaperSource, SearchParams, SearchResult};
 pub use export::{
     CitationData, CitationStatistics, EXPORT_SCHEMA_VERSION, EXPORTED_PAPER_XSD, ExportMetadata,
@@ -53,7 +54,6 @@ pub use export::{
 pub use models::{
     AcademicPaper, Author, DatasetInfo, ExtractedReference, PaperAnalysis, PaperSection, PaperText,
 };
-pub use client::UnpaywallClient;
 pub use pdf::{ExtractionConfig, PdfExtractor, PdfUrlResolver};
 pub use shared::config::Config;
 pub use shared::errors::{AppError, AppResult};

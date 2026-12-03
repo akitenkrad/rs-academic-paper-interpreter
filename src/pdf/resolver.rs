@@ -98,10 +98,7 @@ impl<'a> PdfUrlResolver<'a> {
                         .and_then(|ids| ids.arxiv.as_ref())
                         .filter(|id| !id.is_empty())
                     {
-                        tracing::debug!(
-                            "SS re-fetch found arXiv ID: {}",
-                            arxiv_id
-                        );
+                        tracing::debug!("SS re-fetch found arXiv ID: {}", arxiv_id);
                         return Some(format!("https://arxiv.org/pdf/{}", arxiv_id));
                     }
                     tracing::debug!("SS re-fetch: no PDF URL in response");

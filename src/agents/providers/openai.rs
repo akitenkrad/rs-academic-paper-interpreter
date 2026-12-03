@@ -65,7 +65,6 @@ impl OpenAiProvider {
         };
         OpenAiMessage::from_string(role, msg.content)
     }
-
 }
 
 #[async_trait]
@@ -137,5 +136,4 @@ mod tests {
         let provider = OpenAiProvider::with_model("gpt-4-turbo");
         assert_eq!(provider.default_model(), "gpt-4-turbo");
     }
-
 }

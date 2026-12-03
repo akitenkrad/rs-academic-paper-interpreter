@@ -1098,7 +1098,11 @@ fn print_export_summary(exported: &ExportedPaper, output_path: &std::path::Path,
     }
 
     // File size
-    eprintln!("File:      {} ({})", output_path.display(), format_file_size(file_size));
+    eprintln!(
+        "File:      {} ({})",
+        output_path.display(),
+        format_file_size(file_size)
+    );
 
     // Warnings
     if !exported.export_metadata.warnings.is_empty() {
